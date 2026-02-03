@@ -1,0 +1,95 @@
+/* Colores de fondo */
+body {
+    background-color: #f7f7f7;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #c03046;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Contenido principal */
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+/* Imagen */
+img {
+    width: 25%;
+    height: auto;
+}
+
+/* Párrafo */
+p {
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+/* Lista */
+ul {
+    margin: 20px 0;
+}
+
+li {
+    margin: 10px 0;
+}
+
+/* Botón */
+button {
+    background-color: #44b839;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #2bf920;
+}
+
+/* Footer */
+footer {
+    background-color: #041831;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Pantalla pequeña */
+@media (max-width: 768px) {
+    header {
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    img {
+        width: 100%; /* Imagen ocupa todo el ancho */
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    button {
+        width: 100%; /* Botón ocupa todo el ancho */
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
